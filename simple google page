@@ -1,0 +1,12 @@
+<center>
+    <img src="google.jpg" width="250">
+
+    <br><br>
+
+    <input type="text" placeholder="Search Google">
+
+    <br><br>
+
+    <button>Google Search</button>
+    <button>I'm Feeling Lucky</button>
+</center>
