@@ -1,0 +1,15 @@
+.quote-box {
+  color: #c00909;
+  background: rgb(25, 181, 178);
+  width: 300px;
+  margin-top: 50px;
+  margin-left: auto;
+  margin-right: auto;
+
+  border: 8px solid rgb(10, 0, 0);
+
+  padding-top: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+}
