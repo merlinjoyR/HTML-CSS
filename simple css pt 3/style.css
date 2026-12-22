@@ -1,0 +1,10 @@
+.follow-btn {
+    background-color: white;
+    border: 1px solid #cfd9de;
+    color: #0f1419;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
