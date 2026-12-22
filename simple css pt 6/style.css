@@ -1,0 +1,40 @@
+body {
+    background-color: #111827;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    background-color: #78c7ce;
+    width: 650px;
+    margin: 100px auto;
+    padding: 30px;
+    border-bottom: 10px solid #d8b4e2;
+    gap: 40px;
+}
+
+img {
+    width: 150px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.details {
+    text-align: center;
+}
+
+h2 {
+    color: #020b18;
+    font-size: 28px;
+}
+
+p {
+    font-size: 22px;
+    color: #070216;
+}
+
+h3 {
+    font-size: 23px;
+    color: #010408;
+}
